@@ -1,2 +1,3 @@
 # sunxiangrong.github.io
-Academic homepage of Xiangrong Sun — Computational Biology &amp; Statistical Genetics (CAAS–UCD Joint PhD).
+
+Academic homepage of **Xiangrong Sun (孙祥荣)**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io)

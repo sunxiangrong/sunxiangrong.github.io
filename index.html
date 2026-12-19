@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiangrong Sun | Computational Biology &amp; Statistical Genetics</title>
+  <meta name="description" content="Academic homepage of Xiangrong Sun — CAAS–UCD Joint PhD Candidate in Computational Biology, Statistical Genetics, Regulatory Genomics, and Single-Cell Multi-Omics.">
+  <style>
+    :root {
+      --navy: #17324D;
+      --teal: #087E8B;
+      --ink: #1E293B;
+      --muted: #475569;
+      --subtle: #64748B;
+      --line: #E2E8F0;
+      --card: #F8FAFC;
+      --pill-bg: #EEF5F7;
+      --pill-bd: #CBDCE2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #FFFFFF;
+      line-height: 1.62;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; color: var(--navy); }
+
+    /* Top Minimal Navigation (Minimal-Light style) */
+    header.topnav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.92rem;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--navy); text-decoration: none; }
+
+    /* Main Two-Column Academic Layout */
+    .container {
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 36px 24px 64px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 34px;
+      align-items: start;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .profile-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px 18px;
+      text-align: center;
+    }
+    .monogram {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .profile-name-zh {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .profile-affil {
+      font-size: 0.83rem;
+      color: var(--subtle);
+      line-height: 1.45;
+      margin-bottom: 14px;
+    }
+    .contact-list {
+      list-style: none;
+      text-align: left;
+      font-size: 0.84rem;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+    .contact-list li {
+      margin-bottom: 7px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .contact-list span.lbl {
+      display: block;
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--subtle);
+      font-weight: 600;
+    }
+    /* Reserved slots: uncomment when ORCID & Google Scholar profiles are ready
+    <li><span class="lbl">Google Scholar</span><a href="https://scholar.google.com/...">Profile</a></li>
+    <li><span class="lbl">ORCID</span><a href="https://orcid.org/...">0000-...</a></li>
+    */
+
+    .bio h1 {
+      font-size: 1.95rem;
+      color: var(--navy);
+      line-height: 1.22;
+      margin-bottom: 6px;
+    }
+    .bio .subtitle {
+      font-size: 1.02rem;
+      color: var(--teal);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .bio p {
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .pillar {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--teal);
+      border-radius: 6px;
+      padding: 11px 13px;
+      font-size: 0.86rem;
+      line-height: 1.48;
+    }
+    .pillar strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 3px;
+      font-size: 0.89rem;
+    }
+
+    /* Sections */
+    section {
+      padding-top: 30px;
+    }
+    h2 {
+      font-size: 1.22rem;
+      color: var(--navy);
+      border-bottom: 2px solid var(--navy);
+      display: inline-block;
+      padding-bottom: 3px;
+      margin-bottom: 16px;
+      letter-spacing: 0.2px;
+    }
+
+    /* Publications (Jon Barron clean entry list with action pills) */
+    .pub-item {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .pub-item:last-child { border-bottom: none; }
+    .pub-title {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 1.0rem;
+      margin-bottom: 3px;
+    }
+    .pub-authors {
+      font-size: 0.91rem;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .pub-venue {
+      font-size: 0.89rem;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+    .venue-tag {
+      display: inline-block;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 3px;
+      margin-right: 6px;
+      vertical-align: 1px;
+    }
+    .venue-tag.prep { background: var(--teal); }
+    .venue-tag.conf { background: #475569; }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-bd);
+      border-radius: 4px;
+      padding: 2px 9px;
+    }
+    .pill:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      text-decoration: none;
+    }
+
+    /* Software & Showcase */
+    .showcase-box {
+      margin-bottom: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      background: #FFFFFF;
+    }
+    .showcase-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+    .showcase-caption {
+      font-size: 0.82rem;
+      color: var(--subtle);
+      margin-top: 8px;
+      line-height: 1.45;
+    }
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .repo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .repo-card h3 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .repo-card p {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    /* Skills & Education */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .stack-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 15px;
+      font-size: 0.88rem;
+    }
+    .stack-box strong {
+      color: var(--navy);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .edu-list {
+      list-style: none;
+    }
+    .edu-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+    .edu-list li:last-child { border-bottom: none; }
+    .edu-date { color: var(--subtle); white-space: nowrap; font-size: 0.86rem; }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .pillars, .repo-grid, .stack-grid { grid-template-columns: 1fr; }
+      .edu-list li { flex-direction: column; gap: 2px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topnav">
+    <div class="nav-inner">
+      <a class="brand" href="#">Xiangrong Sun</a>
+      <nav class="nav-links">
+        <a href="#publications">Publications</a>
+        <a href="#software">Open-Source Code</a>
+        <a href="#methods">Methods &amp; Stack</a>
+        <a href="#education">Education</a>
+        <a href="https://github.com/sunxiangrong" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <aside class="profile-card">
+        <div class="monogram">XS</div>
+        <div class="profile-name-zh">孙祥荣 · Xiangrong Sun</div>
+        <div class="profile-affil">
+          Joint PhD Candidate<br>
+          CAAS &amp; University College Dublin (UCD)
+        </div>
+        <ul class="contact-list">
+          <li>
+            <span class="lbl">Location</span>
+            Dublin, Ireland
+          </li>
+          <li>
+            <span class="lbl">Email</span>
+            <a href="mailto:sxr3339856719@gmail.com">sxr3339856719@gmail.com</a>
+          </li>
+          <li>
+            <span class="lbl">GitHub</span>
+            <a href="https://github.com/sunxiangrong" target="_blank" rel="noopener">github.com/sunxiangrong</a>
+          </li>
+        </ul>
+      </aside>
+
+      <div class="bio">
+        <h1>Xiangrong Sun</h1>
+        <div class="subtitle">Computational Biology · Statistical Genetics · Single-Cell Multi-Omics</div>
+        <p>
+          I am a Joint PhD Candidate at the <strong>Chinese Academy of Agricultural Sciences (CAAS)</strong> and <strong>University College Dublin (UCD)</strong>. My research focuses on statistical genetics, regulatory genomics, and single-cell multi-omics integration, using <strong>sheep</strong> as a primary model organism alongside cross-species validation in cattle and humans.
+        </p>
+        <p>
+          Across my doctoral work, I follow a bottom-up progression: building population-scale multi-tissue regulatory atlases (<strong>SheepGTEx</strong>, <strong>SheepEpimap</strong>), resolving cell-context-specific genetic regulation in single-cell atlases (<strong>SheepCA</strong>), and advancing end-to-end <strong>multi-omics deep learning</strong> models for regulatory and complex-trait prediction.
+        </p>
+
+        <div class="pillars">
+          <div class="pillar">
+            <strong>1. Regulatory Atlases</strong>
+            2,816 sheep across 51 tissues (7 molQTL modalities) &amp; 516 epigenomic profiles across 43 tissues.
+          </div>
+          <div class="pillar">
+            <strong>2. Single-Cell Genetics</strong>
+            1.46M single cells (129 cell types): cell-interaction eQTLs (ieQTL) &amp; cross-species trait mapping.
+          </div>
+          <div class="pillar">
+            <strong>3. Post-GWAS &amp; Bio-AI</strong>
+            Cross-species post-GWAS validation (14,987 cattle) &amp; bottom-up multi-omics deep learning fusion.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="publications">
+      <h2>Selected Publications &amp; Presentations</h2>
+
+      <div class="pub-item">
+        <div class="pub-title">A multi-tissue atlas of genetic regulatory effects in sheep</div>
+        <div class="pub-authors">M. Gong*, Z. Zhuang*, <strong>X. Sun*</strong> (co-first author), et al.</div>
+        <div class="pub-venue"><span class="venue-tag">Nature Genetics · 2026</span> Published · Multi-tissue molQTL atlas (SheepGTEx: 2,816 individuals, 51 tissues, 34 complex traits)</div>
+        <div class="pills">
+          <a class="pill" href="https://pubmed.ncbi.nlm.nih.gov/43004001/" target="_blank" rel="noopener">PubMed: 43004001</a>
+          <a class="pill" href="https://doi.org/10.1101/2025.11.03.686346" target="_blank" rel="noopener">bioRxiv Preprint</a>
+          <a class="pill" href="https://github.com/sunxiangrong/sheep-twas" target="_blank" rel="noopener">TWAS Code</a>
+          <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">Post-GWAS Toolkit</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-title">A multi-tissue epigenomic atlas links the sheep non-coding genome to domestication and complex traits</div>
+        <div class="pub-authors">Z. Meng*, S. Zhang*, Z. Zhuang*, et al. (<strong>X. Sun*</strong>, co-first author)</div>
+        <div class="pub-venue"><span class="venue-tag">Nature Genetics · Under Review</span> 2026 · SheepEpimap (43 tissues, 516 epigenomic profiles, chromatin-state heritability &amp; enhancer enrichment)</div>
+        <div class="pills">
+          <a class="pill" href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">bioRxiv: 10.64898/2026.08.22.746371</a>
+          <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">Enrichment Pipelines</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-title">Single-cell regulatory genetics and cross-species complex-trait mapping in sheep (SheepCA)</div>
+        <div class="pub-authors"><strong>X. Sun</strong>, et al.</div>
+        <div class="pub-venue"><span class="venue-tag prep">Manuscript in Prep · VIBE 2026</span> 1.46M cells across 42 tissues &amp; 129 cell types · Conference poster presented at VIBE 2026</div>
+        <div class="pills">
+          <a class="pill" href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">SheepCellAtlas Code</a>
+          <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/08_scrna_lineage_trait_fdr_dotplot.ipynb" target="_blank" rel="noopener">Colab Demo (scPagwas)</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-title">Pathway-guided interpretable deep learning for neurodegenerative disease gene prioritisation</div>
+        <div class="pub-authors"><strong>X. Sun</strong> (1st author, IEEE PRML 2023 Oral; 2nd author, ICAI 2023 Oral, Springer)</div>
+        <div class="pub-venue"><span class="venue-tag conf">Peer-Reviewed Conferences &amp; Journals · 2022–2023</span> P-Net / PASNet biological network architectures; plus 1st-author journal article in <em>Acta Medicinae Sinica</em> (2023)</div>
+        <div class="pills">
+          <a class="pill" href="https://doi.org/10.1109/PRML59573.2023.10348276" target="_blank" rel="noopener">IEEE DOI</a>
+          <a class="pill" href="https://link.springer.com/chapter/10.1007/978-981-97-0903-8_14" target="_blank" rel="noopener">Springer Chapter</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="software">
+      <h2>Open-Source Software &amp; Reproducible Workflows</h2>
+
+      <div class="showcase-box">
+        <img src="assets/toolkit_showcase.png" alt="Representative multi-omics plotting templates from BioMultiOmics-Toolkit">
+        <div class="showcase-caption">
+          <strong>Representative Colab-ready visualization modules:</strong> (a) 3-track joint regional locus association across GWAS, bulk molQTL, and cell-interaction ieQTL; (b) 7-modality molQTL vs. matched-control heritability (Δh²) distributions; (c) lineage-stratified single-cell trait enrichment (scPagwas).
+        </div>
+      </div>
+
+      <div class="repo-grid">
+        <div class="repo-card">
+          <div>
+            <h3>BioMultiOmics-Toolkit</h3>
+            <p>Unified HPC pipelines (WGS, RNA-seq/ASE, Meta-GWAS, and 11 Post-GWAS statistical methods), 12 Colab-ready notebooks, and 6 end-to-end project maps.</p>
+          </div>
+          <div class="pills">
+            <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">GitHub</a>
+            <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/06_gwas_bulk_ieqtl_joint_locus_plot.ipynb" target="_blank" rel="noopener">Locus Colab</a>
+            <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/07_ldak_matched_h2_violin_plot.ipynb" target="_blank" rel="noopener">Δh² Colab</a>
+          </div>
+        </div>
+
+        <div class="repo-card">
+          <div>
+            <h3>SheepCellAtlas</h3>
+            <p>Public regulatory genetics workflows for the 1.46M-cell Sheep Cell Atlas: DWLS deconvolution, OmiGA cell-interaction ieQTLs, scPagwas, and human disease bridging.</p>
+          </div>
+          <div class="pills">
+            <a class="pill" href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">GitHub</a>
+            <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/08_scrna_lineage_trait_fdr_dotplot.ipynb" target="_blank" rel="noopener">scPagwas Colab</a>
+          </div>
+        </div>
+
+        <div class="repo-card">
+          <div>
+            <h3>sheep-twas</h3>
+            <p>Multi-tissue transcriptome-wide association study (S-PrediXcan &amp; S-MultiXcan) summarization, fair cross-method benchmarking, and TWAS × coloc UpSet plotting.</p>
+          </div>
+          <div class="pills">
+            <a class="pill" href="https://github.com/sunxiangrong/sheep-twas" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>Technical Stack</h2>
+      <div class="stack-grid">
+        <div class="stack-box">
+          <strong>Statistical Genetics &amp; Post-GWAS</strong>
+          PLINK · GCTA (MLMA / fastGWA / COJO) · METAL · REGENIE · LDAK / SumHer · SuSiE · MESuSiE · coloc · fastENLOC · MashR · SMR / HEIDI · S-PrediXcan / S-MultiXcan · E-MAGMA · S-LDSC
+        </div>
+        <div class="stack-box">
+          <strong>Single-Cell &amp; Regulatory Genomics</strong>
+          Scanpy · Seurat · scPagwas · TensorQTL · DWLS · OmiGA · GATK4 · GLIMPSE2 · Beagle · STAR 2-pass / WASP · bcftools / samtools
+        </div>
+        <div class="stack-box">
+          <strong>Machine Learning &amp; Programming</strong>
+          Python · R · scikit-learn · Pathway-guided neural networks (P-Net / PASNet) · Multi-omics deep learning integration · Publication-grade data visualization
+        </div>
+        <div class="stack-box">
+          <strong>HPC Workflows &amp; Reproducibility</strong>
+          Linux HPC (SLURM / LSF / jsub) · Snakemake · Git · Google Colab reproducible notebooks · Coordinate-system &amp; multiple-testing guardrails
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education &amp; Visiting Research</h2>
+      <ul class="edu-list">
+        <li>
+          <div><strong>Joint PhD in Animal Genetics and Breeding</strong> · Chinese Academy of Agricultural Sciences (CAAS) &amp; University College Dublin (UCD)</div>
+          <div class="edu-date">2024 – Present</div>
+        </li>
+        <li>
+          <div><strong>Visiting Doctoral Researcher</strong> · University College Dublin (UCD), Ireland — Cross-species multi-omics post-GWAS</div>
+          <div class="edu-date">2026</div>
+        </li>
+        <li>
+          <div><strong>MSc in Biomedical Engineering</strong> · Guilin Medical University ( &amp; Guest Student at SIAT, Chinese Academy of Sciences)</div>
+          <div class="edu-date">2021 – 2024</div>
+        </li>
+        <li>
+          <div><strong>BEng in Internet of Things Engineering</strong> · Qufu Normal University</div>
+          <div class="edu-date">2017 – 2021</div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>© 2026 Xiangrong Sun · Built on GitHub Pages</div>
+      <div><a href="mailto:sxr3339856719@gmail.com">sxr3339856719@gmail.com</a> · <a href="https://github.com/sunxiangrong">github.com/sunxiangrong</a></div>
+    </footer>
+  </main>
+
+</body>
+</html>
