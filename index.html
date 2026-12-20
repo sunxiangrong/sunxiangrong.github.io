@@ -391,21 +391,21 @@
           I am a Joint PhD Candidate at the <strong>Chinese Academy of Agricultural Sciences (CAAS)</strong> and <strong>University College Dublin (UCD)</strong>. My research focuses on statistical genetics, regulatory genomics, and single-cell multi-omics integration, using <strong>sheep</strong> as a primary model organism alongside cross-species validation in cattle and humans.
         </p>
         <p>
-          Across my doctoral work, I follow a bottom-up progression: building population-scale multi-tissue regulatory atlases (<strong>SheepGTEx</strong>, <strong>SheepEpimap</strong>), resolving cell-context-specific genetic regulation in single-cell atlases (<strong>SheepCA</strong>), and advancing end-to-end <strong>multi-omics deep learning</strong> models for regulatory and complex-trait prediction.
+          My work follows three threads: (1) established population-scale regulatory atlases (<strong>SheepGTEx</strong>, <strong>SheepEpimap</strong>, <strong>SheepCA</strong>) with their analysis code fixed as reusable public tools; (2) <strong>post-GWAS integration</strong> of these resources with Australian sheep GWAS during a 2027 visiting research stay at DEECA (Victoria, Australia); and (3) developing towards an end-to-end <strong>multi-omics deep-learning fusion</strong> model with biological priors in latent space.
         </p>
 
         <div class="pillars">
           <div class="pillar">
-            <strong>1. Regulatory Atlases</strong>
-            2,816 sheep across 51 tissues (7 molQTL modalities) &amp; 516 epigenomic profiles across 43 tissues.
+            <strong>1. Established Atlases &amp; Tools</strong>
+            SheepGTEx (2,816 sheep, 51 tissues, 7 molQTL modalities), SheepEpimap (516 profiles, 43 tissues) &amp; SheepCA (1.46M cells, 129 cell types) — code and tools fixed for reuse.
           </div>
           <div class="pillar">
-            <strong>2. Single-Cell Genetics</strong>
-            1.46M single cells (129 cell types): cell-interaction eQTLs (ieQTL) &amp; cross-species trait mapping.
+            <strong>2. Post-GWAS Integration</strong>
+            Applying the sheep multi-omics resources to Australian sheep GWAS — DEECA visiting research, 2027; cross-species validation in 14,987 cattle.
           </div>
           <div class="pillar">
-            <strong>3. Post-GWAS &amp; Bio-AI</strong>
-            Cross-species post-GWAS validation (14,987 cattle) &amp; bottom-up multi-omics deep learning fusion.
+            <strong>3. Multi-Omics Fusion Modelling</strong>
+            Developing towards an end-to-end multi-omics deep-learning fusion model with biological priors in latent space.
           </div>
         </div>
       </div>
@@ -421,14 +421,14 @@
         <div class="pills">
           <a class="pill" href="https://pubmed.ncbi.nlm.nih.gov/43004001/" target="_blank" rel="noopener">PubMed: 43004001</a>
           <a class="pill" href="https://doi.org/10.1101/2025.11.03.686346" target="_blank" rel="noopener">bioRxiv Preprint</a>
-          <a class="pill" href="https://github.com/sunxiangrong/sheep-twas" target="_blank" rel="noopener">TWAS Code</a>
+          <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/01_SheepGTEx/twas" target="_blank" rel="noopener">TWAS Code</a>
           <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">Post-GWAS Toolkit</a>
         </div>
       </div>
 
       <div class="pub-item">
         <div class="pub-title">A multi-tissue epigenomic atlas links the sheep non-coding genome to domestication and complex traits</div>
-        <div class="pub-authors">Z. Meng*, S. Zhang*, Z. Zhuang*, et al. (<strong>X. Sun*</strong>, co-first author)</div>
+        <div class="pub-authors">Z. Meng, S. Zhang, Z. Zhuang, et al.</div>
         <div class="pub-venue"><span class="venue-tag">Nature Genetics · Under Review</span> 2026 · SheepEpimap (43 tissues, 516 epigenomic profiles, chromatin-state heritability &amp; enhancer enrichment)</div>
         <div class="pills">
           <a class="pill" href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">bioRxiv: 10.64898/2026.08.22.746371</a>
@@ -438,7 +438,7 @@
 
       <div class="pub-item">
         <div class="pub-title">Single-cell regulatory genetics and cross-species complex-trait mapping in sheep (SheepCA)</div>
-        <div class="pub-authors"><strong>X. Sun</strong>, et al.</div>
+        <div class="pub-authors">X. Zhang, <strong>X. Sun</strong> (co-first, 2nd listed), et al.</div>
         <div class="pub-venue"><span class="venue-tag prep">Manuscript in Prep · VIBE 2026</span> 1.46M cells across 42 tissues &amp; 129 cell types · Conference poster presented at VIBE 2026</div>
         <div class="pills">
           <a class="pill" href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">SheepCellAtlas Code</a>
@@ -471,7 +471,7 @@
         <div class="repo-card">
           <div>
             <h3>BioMultiOmics-Toolkit</h3>
-            <p>Unified HPC pipelines (WGS, RNA-seq/ASE, Meta-GWAS, and 11 Post-GWAS statistical methods), 12 Colab-ready notebooks, and 6 end-to-end project maps.</p>
+            <p>24 HPC pipeline scripts (WGS, RNA-seq/ASE, Meta-GWAS, and 12 Post-GWAS method groups), 12 Colab-ready notebooks, and 6 end-to-end project maps.</p>
           </div>
           <div class="pills">
             <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">GitHub</a>
@@ -493,11 +493,11 @@
 
         <div class="repo-card">
           <div>
-            <h3>sheep-twas</h3>
-            <p>Multi-tissue transcriptome-wide association study (S-PrediXcan &amp; S-MultiXcan) summarization, fair cross-method benchmarking, and TWAS × coloc UpSet plotting.</p>
+            <h3>SheepGTEx TWAS Module</h3>
+            <p>Multi-tissue TWAS (S-PrediXcan &amp; S-MultiXcan) summarization, fair cross-method benchmarking, and TWAS × coloc UpSet plotting — part of BioMultiOmics-Toolkit.</p>
           </div>
           <div class="pills">
-            <a class="pill" href="https://github.com/sunxiangrong/sheep-twas" target="_blank" rel="noopener">GitHub</a>
+            <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/01_SheepGTEx/twas" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
       </div>
@@ -516,7 +516,7 @@
         </div>
         <div class="stack-box">
           <strong>Machine Learning &amp; Programming</strong>
-          Python · R · scikit-learn · Pathway-guided neural networks (P-Net / PASNet) · Multi-omics deep learning integration · Publication-grade data visualization
+          Python · R · scikit-learn · Pathway-guided neural networks (P-Net / PASNet) · Multi-omics deep-learning fusion (developing towards) · Publication-grade data visualization
         </div>
         <div class="stack-box">
           <strong>HPC Workflows &amp; Reproducibility</strong>
@@ -530,18 +530,18 @@
       <ul class="edu-list">
         <li>
           <div><strong>Joint PhD in Animal Genetics and Breeding</strong> · Chinese Academy of Agricultural Sciences (CAAS) &amp; University College Dublin (UCD)</div>
-          <div class="edu-date">2024 – Present</div>
+          <div class="edu-date">2024 – Expected Sep 2028</div>
         </li>
         <li>
-          <div><strong>Visiting Doctoral Researcher</strong> · University College Dublin (UCD), Ireland — Cross-species multi-omics post-GWAS</div>
-          <div class="edu-date">2026</div>
+          <div><strong>Visiting Researcher</strong> · DEECA, Victoria, Australia — Sheep post-GWAS multi-omics integration</div>
+          <div class="edu-date">2027</div>
         </li>
         <li>
-          <div><strong>MSc in Biomedical Engineering</strong> · Guilin Medical University ( &amp; Guest Student at SIAT, Chinese Academy of Sciences)</div>
+          <div>MSc in Biomedical Engineering · Shenzhen Institute of Advanced Technology, CAS &amp; Guilin Medical University</div>
           <div class="edu-date">2021 – 2024</div>
         </li>
         <li>
-          <div><strong>BEng in Internet of Things Engineering</strong> · Qufu Normal University</div>
+          <div>BEng in Internet of Things Engineering · Qufu Normal University</div>
           <div class="edu-date">2017 – 2021</div>
         </li>
       </ul>
