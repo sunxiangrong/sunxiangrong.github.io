@@ -359,7 +359,7 @@
     <div class="hero">
       <aside class="profile-card">
         <div class="monogram">XS</div>
-        <div class="profile-name-zh">Xiangrong Sun</div>
+        <div class="profile-name-zh">孙向荣</div>
         <div class="profile-affil">
           Joint PhD Candidate<br>
           CAAS &amp; University College Dublin (UCD)
@@ -391,7 +391,7 @@
           I am a Joint PhD Candidate at the <strong>Chinese Academy of Agricultural Sciences (CAAS)</strong> and <strong>University College Dublin (UCD)</strong>. My research focuses on statistical genetics, regulatory genomics, and single-cell multi-omics integration, using <strong>sheep</strong> as a primary model organism alongside cross-species validation in cattle and humans.
         </p>
         <p>
-          My work has three parts: (1) population-scale <strong>regulatory atlases</strong> for sheep (<strong>SheepGTEx</strong>, <strong>SheepEpimap</strong>, <strong>SheepCA</strong>), with the analysis code maintained as reusable public tools; (2) <strong>multi-omics methods and applications</strong> that connect these atlases to complex traits — GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping, with post-GWAS analysis maintained as part of this methods work, including its application to Australian sheep GWAS during a 2027 visiting research stay at DEECA (Victoria, Australia); and (3) developing towards an end-to-end <strong>multi-omics deep-learning fusion</strong> model with biological priors in latent space.
+          My work has three parts: (1) population-scale <strong>regulatory atlases</strong> for sheep (<strong>SheepGTEx</strong>, <strong>SheepEpimap</strong>, <strong>SheepCA</strong>), with the analysis code maintained as reusable public tools; (2) <strong>multi-omics methods and applications</strong> that connect these atlases to complex traits — GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping, with post-GWAS analysis maintained as part of this methods work, including its application to Australian sheep GWAS during a Feb–May 2027 (~3 months) visiting research stay at Agriculture Victoria (DEECA), Australia; and (3) developing towards an end-to-end <strong>multi-omics deep-learning fusion</strong> model with biological priors in latent space.
         </p>
 
         <div class="pillars">
@@ -401,7 +401,7 @@
           </div>
           <div class="pillar">
             <strong>2. Multi-Omics Methods &amp; Applications</strong>
-            GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping, maintained as reusable methods; applied to Australian sheep GWAS at DEECA in 2027 and validated across species in 14,987 cattle.
+            GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping, maintained as reusable methods; applied to Australian sheep GWAS at Agriculture Victoria (DEECA) in Feb–May 2027 and validated across species in 14,987 cattle.
           </div>
           <div class="pillar">
             <strong>3. Multi-Omics Fusion Modelling</strong>
@@ -434,10 +434,8 @@
       <div class="pub-item">
         <div class="pub-title">A multi-tissue epigenomic atlas links the sheep non-coding genome to domestication and complex traits</div>
         <div class="pub-authors">Z. Meng*, S. Zhang*, Z. Zhuang*, et al. (<strong>X. Sun*</strong>, co-first author, co-corresponding author)</div>
-        <div class="pub-venue"><span class="venue-tag">Nature Genetics · Under Review</span> 2026 · SheepEpimap (43 tissues, 516 epigenomic profiles, chromatin-state heritability &amp; enhancer enrichment)</div>
-        <div class="showcase-box" style="border-style: dashed; text-align: center; padding: 26px 16px;">
-          <div class="showcase-caption" style="margin-top: 0;"><strong>SheepEpimap overview figure</strong> — the atlas overview (Fig. 1) from the bioRxiv preprint will be shown here; in the meantime, see the <a href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">preprint</a> for the 43-tissue, 516-profile regulatory annotation.</div>
-        </div>
+        <div class="pub-venue"><span class="venue-tag">bioRxiv Preprint · Under review at Nature Genetics</span> 2026 · SheepEpimap (43 tissues, 516 epigenomic profiles, chromatin-state heritability &amp; enhancer enrichment) · Co-first &amp; co-corresponding author</div>
+
         <div class="pills">
           <a class="pill" href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">bioRxiv: 10.64898/2026.08.22.746371</a>
           <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/02_SheepEpimap" target="_blank" rel="noopener">Project &amp; Enrichment Methods</a>
@@ -448,9 +446,7 @@
         <div class="pub-title">Single-cell regulatory genetics and cross-species complex-trait mapping in sheep (SheepCA)</div>
         <div class="pub-authors">X. Zhang, <strong>X. Sun</strong> (co-first, 2nd listed), et al.</div>
         <div class="pub-venue"><span class="venue-tag prep">Manuscript in Prep · VIBE 2026</span> 1.46M cells across 42 tissues &amp; 129 cell types · Conference poster presented at VIBE 2026</div>
-        <div class="showcase-box" style="border-style: dashed; text-align: center; padding: 26px 16px;">
-          <div class="showcase-caption" style="margin-top: 0;"><strong>SheepCA schematic forthcoming</strong> — an overview schematic of the single-cell atlas, cell-type interaction eQTLs and cross-species trait mapping will be added here.</div>
-        </div>
+
         <div class="pills">
           <a class="pill" href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">SheepCellAtlas Code</a>
           <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/08_scrna_lineage_trait_fdr_dotplot.ipynb" target="_blank" rel="noopener">Colab Demo (scPagwas)</a>
@@ -470,13 +466,6 @@
 
     <section id="software">
       <h2>Open-Source Software &amp; Reproducible Workflows</h2>
-
-      <div class="showcase-box">
-        <img src="assets/toolkit_showcase.png" alt="Representative multi-omics plotting templates from BioMultiOmics-Toolkit">
-        <div class="showcase-caption">
-          <strong>Representative Colab-ready visualisation modules</strong> (demonstration data): (a) three-track joint regional association across GWAS, bulk molQTL and cell-interaction ieQTL — the colocalisation view used for trait annotation; (b) 7-modality molQTL vs. matched-control heritability (Δh²) distributions; (c) lineage-stratified single-cell trait enrichment (scPagwas).
-        </div>
-      </div>
 
       <div class="repo-grid">
         <div class="repo-card">
@@ -527,7 +516,7 @@
         </div>
         <div class="stack-box">
           <strong>Machine Learning &amp; Programming</strong>
-          Python · R · scikit-learn · Pathway-guided neural networks (P-Net / PASNet) · Multi-omics deep-learning fusion (developing towards) · Publication-grade data visualization
+          Python · R · scikit-learn · Pathway-guided neural networks (P-Net / PASNet) · Multi-omics deep-learning fusion (in active development) · Publication-grade data visualization
         </div>
         <div class="stack-box">
           <strong>HPC Workflows &amp; Reproducibility</strong>
@@ -544,11 +533,11 @@
           <div class="edu-date">2024 – Expected Sep 2028</div>
         </li>
         <li>
-          <div><strong>Visiting Researcher</strong> · DEECA, Victoria, Australia — Applying sheep multi-omics resources to Australian sheep GWAS</div>
-          <div class="edu-date">2027</div>
+          <div><strong>Visiting Researcher (Incoming)</strong> · Agriculture Victoria (DEECA), Australia — Applying sheep multi-omics resources to Australian sheep GWAS</div>
+          <div class="edu-date">Feb–May 2027 (~3 months)</div>
         </li>
         <li>
-          <div>MSc in Biomedical Engineering · Shenzhen Institute of Advanced Technology, CAS &amp; Guilin Medical University</div>
+          <div>MSc in Biomedical Engineering · Guilin Medical University &amp; Shenzhen Institute of Advanced Technology, CAS (joint programme; based in Shenzhen from 2022)</div>
           <div class="edu-date">2021 – 2024</div>
         </li>
         <li>
@@ -559,7 +548,7 @@
     </section>
 
     <footer>
-      <div>© 2026 Xiangrong · Built on GitHub Pages from the <a href="https://github.com/sunxiangrong/sunxiangrong.github.io">sunxiangrong.github.io</a> repository; content maintained in sync with the <a href="https://github.com/sunxiangrong/sunxiangrong">GitHub profile README</a>.</div>
+      <div>© 2026 Xiangrong · Built on GitHub Pages from the <a href="https://github.com/sunxiangrong/sunxiangrong.github.io">sunxiangrong.github.io</a> repository.</div>
       <div><a href="mailto:xiangrong.sun@ucdconnect.ie">xiangrong.sun@ucdconnect.ie</a> · <a href="https://github.com/sunxiangrong">github.com/sunxiangrong</a></div>
     </footer>
   </main>
