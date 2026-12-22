@@ -187,67 +187,189 @@
     }
 
     /* Publications (Jon Barron clean entry list with action pills) */
-    .pub-item {
-      padding: 16px 0;
-      border-bottom: 1px solid var(--line);
+    /* Editorial Publications (ChenLab-inspired split card + Read More toggle) */
+    .pub-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
-    .pub-item:last-child { border-bottom: none; }
-    .pub-split {
+    .pub-card {
       display: grid;
-      grid-template-columns: 250px 1fr;
-      gap: 20px;
-      align-items: start;
-    }
-    .pub-thumb {
-      display: block;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
       border: 1px solid var(--line);
       border-radius: 6px;
-      padding: 6px;
+      overflow: hidden;
       background: #FFFFFF;
-      transition: border-color 0.15s ease;
     }
-    .pub-thumb:hover { border-color: var(--teal); }
-    .pub-thumb img {
+    .pub-card.pub-card-full {
+      grid-template-columns: 1fr;
+    }
+    .pub-left {
+      background: #F6F8FA;
+      padding: 22px 24px 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .pub-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.80rem;
+      color: var(--subtle);
+    }
+    .pub-idx {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 22px;
+      padding: 0 5px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .pub-journal {
+      font-style: italic;
+      color: var(--muted);
+    }
+    .pub-headline {
+      font-size: 1.24rem;
+      font-weight: 600;
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .pub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .pub-actions a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 1px;
+    }
+    .pub-actions a:hover {
+      color: var(--teal);
+      border-bottom-color: var(--teal);
+      text-decoration: none;
+    }
+    details.pub-more {
+      margin-top: 2px;
+    }
+    details.pub-more > summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--ink);
+      user-select: none;
+    }
+    details.pub-more > summary::-webkit-details-marker { display: none; }
+    .rm-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+    .rm-toggle:hover { color: var(--teal); }
+    .rm-chevron {
+      display: inline-block;
+      transition: transform 0.16s ease;
+      font-size: 0.78rem;
+    }
+    details.pub-more[open] .rm-chevron { transform: rotate(180deg); }
+    details.pub-more:not([open]) .rm-label-less { display: none; }
+    details.pub-more[open] .rm-label-more { display: none; }
+    .pub-body {
+      margin-top: 14px;
+      padding: 2px 0 2px 14px;
+      border-left: 1.5px solid #94A3B8;
+    }
+    .pub-authors {
+      font-size: 0.82rem;
+      color: var(--subtle);
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+    .pub-abstract {
+      font-size: 0.86rem;
+      color: var(--ink);
+      line-height: 1.56;
+    }
+    .pub-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      border-left: 1px solid var(--line);
+      padding: 12px;
+      text-decoration: none;
+    }
+    .pub-right:hover { background: #FCFDFF; }
+    .pub-right img {
       width: 100%;
       height: auto;
+      max-height: 360px;
+      object-fit: contain;
       display: block;
       border-radius: 3px;
+    }
+    .pub-stats-panel {
+      width: 100%;
+      height: 100%;
+      min-height: 210px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .pub-stat-cell {
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 10px;
+      text-align: center;
+    }
+    .pub-stat-num {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+    .pub-stat-lbl {
+      font-size: 0.76rem;
+      color: var(--subtle);
+      margin-top: 4px;
     }
     .pub-fig-note {
       font-size: 0.78rem;
       color: var(--subtle);
-      margin-top: 8px;
+      margin-top: 10px;
       line-height: 1.45;
     }
-    .pub-title {
-      font-weight: 700;
-      color: var(--navy);
-      font-size: 1.0rem;
-      margin-bottom: 3px;
-    }
-    .pub-authors {
-      font-size: 0.91rem;
-      color: var(--muted);
-      margin-bottom: 3px;
-    }
-    .pub-venue {
-      font-size: 0.89rem;
-      color: var(--ink);
-      margin-bottom: 7px;
-    }
-    .venue-tag {
-      display: inline-block;
-      background: var(--navy);
-      color: #FFFFFF;
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 1px 7px;
-      border-radius: 3px;
-      margin-right: 6px;
-      vertical-align: 1px;
-    }
-    .venue-tag.prep { background: var(--teal); }
-    .venue-tag.conf { background: #475569; }
     .pills {
       display: flex;
       flex-wrap: wrap;
@@ -361,8 +483,8 @@
     }
 
     @media (max-width: 760px) {
-      .hero, .pub-split { grid-template-columns: 1fr; }
-      .pub-thumb { max-width: 420px; }
+      .hero, .pub-card { grid-template-columns: 1fr; }
+      .pub-right { border-left: none; border-top: 1px solid var(--line); }
       .pillars, .repo-grid, .stack-grid { grid-template-columns: 1fr; }
       .edu-list li { flex-direction: column; gap: 2px; }
     }
@@ -446,66 +568,127 @@
     <section id="publications">
       <h2>Selected Publications &amp; Presentations</h2>
 
-      <div class="pub-item">
-        <div class="pub-split">
-          <a class="pub-thumb" href="assets/sheepgtex_fig1.jpg" target="_blank" rel="noopener" title="Click to view full-resolution SheepGTEx Fig. 1">
+      <div class="pub-stack">
+        <!-- 01: SheepGTEx (Expanded by default) -->
+        <article class="pub-card">
+          <div class="pub-left">
+            <div class="pub-meta">
+              <span class="pub-idx">01</span>
+              <span>2026 &nbsp;·&nbsp; <span class="pub-journal">Nature Genetics</span> &nbsp;·&nbsp; Published</span>
+            </div>
+            <h3 class="pub-headline">A multi-tissue atlas of genetic regulatory effects in sheep</h3>
+            <details class="pub-more" open>
+              <summary>
+                <span class="rm-toggle"><span class="rm-chevron">⌄</span><span class="rm-label-more">Read More</span><span class="rm-label-less">Show Less</span></span>
+                <span class="pub-actions">
+                  <a href="https://pubmed.ncbi.nlm.nih.gov/43004001/" target="_blank" rel="noopener">PubMed</a>
+                  <a href="https://doi.org/10.1101/2025.11.03.686346" target="_blank" rel="noopener">bioRxiv</a>
+                  <a href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/01_SheepGTEx" target="_blank" rel="noopener">Code</a>
+                </span>
+              </summary>
+              <div class="pub-body">
+                <div class="pub-authors">M. Gong*, Z. Zhuang*, <strong>X. Sun*</strong>, et al.</div>
+                <p class="pub-abstract">
+                  Within the FarmGTEx consortium, the team constructed <strong>SheepGTEx</strong> (2,816 sheep, 51 tissues, 6,761 RNA-seq) spanning 7 molecular QTL modalities (eQTL, eeQTL, isoQTL, enQTL, sQTL, stQTL, and 3'aQTL). My contribution centred on preparing GLIMPSE2-imputed meta-GWAS summary statistics across 34 complex traits / 11 breeds and leading GWAS–molQTL integration — colocalisation (coloc, fastENLOC), TWAS (S-PrediXcan, S-MultiXcan), and matched heritability comparison (LDAK) — to prioritise candidate regulatory mechanisms and genes.
+                </p>
+              </div>
+            </details>
+          </div>
+          <a class="pub-right" href="assets/sheepgtex_fig1.jpg" target="_blank" rel="noopener" title="Click to view full-resolution SheepGTEx Fig. 1">
             <img src="assets/sheepgtex_fig1.jpg" alt="SheepGTEx Fig. 1 graphical summary">
           </a>
-          <div>
-            <div class="pub-title">A multi-tissue atlas of genetic regulatory effects in sheep</div>
-            <div class="pub-authors">M. Gong*, Z. Zhuang*, <strong>X. Sun*</strong> (co-first author), et al.</div>
-            <div class="pub-venue"><span class="venue-tag">Nature Genetics · 2026</span> Published · SheepGTEx (2,816 individuals, 51 tissues, 34 complex traits)</div>
-            <div class="pub-venue"><strong>My contribution</strong> centred on the trait-association side of the atlas: annotating GWAS loci for the 34 complex traits with molecular-QTL evidence, and applying GWAS–molQTL integration — colocalisation and TWAS-based prioritisation — to identify candidate regulatory mechanisms.</div>
-            <div class="pills">
-              <a class="pill" href="https://pubmed.ncbi.nlm.nih.gov/43004001/" target="_blank" rel="noopener">PubMed: 43004001</a>
-              <a class="pill" href="https://doi.org/10.1101/2025.11.03.686346" target="_blank" rel="noopener">bioRxiv Preprint</a>
-              <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/01_SheepGTEx" target="_blank" rel="noopener">Project &amp; TWAS Code</a>
-              <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit" target="_blank" rel="noopener">Multi-Omics Toolkit</a>
-            </div>
-            <div class="pub-fig-note">Left: Fig. 1 overview from the CC-BY bioRxiv preprint (click image to enlarge).</div>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <div class="pub-item">
-        <div class="pub-split">
-          <a class="pub-thumb" href="assets/sheep_epimap_fig1.jpg" target="_blank" rel="noopener" title="Click to view full-resolution SheepEpimap Fig. 1">
+        <!-- 02: SheepEpimap (Collapsed by default) -->
+        <article class="pub-card">
+          <div class="pub-left">
+            <div class="pub-meta">
+              <span class="pub-idx">02</span>
+              <span>2026 &nbsp;·&nbsp; <span class="pub-journal">bioRxiv</span> &nbsp;·&nbsp; Under Review at Nature Genetics</span>
+            </div>
+            <h3 class="pub-headline">A multi-tissue epigenomic atlas links the sheep non-coding genome to domestication and complex traits</h3>
+            <details class="pub-more">
+              <summary>
+                <span class="rm-toggle"><span class="rm-chevron">⌄</span><span class="rm-label-more">Read More</span><span class="rm-label-less">Show Less</span></span>
+                <span class="pub-actions">
+                  <a href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">bioRxiv</a>
+                  <a href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/02_SheepEpimap" target="_blank" rel="noopener">Code</a>
+                </span>
+              </summary>
+              <div class="pub-body">
+                <div class="pub-authors">Z. Meng*, …, <strong>X. Sun*</strong>, et al.</div>
+                <p class="pub-abstract">
+                  The team generated <strong>SheepEpimap</strong> epigenomic annotations (43 adult tissues, 516 CUT&amp;Tag, ATAC-seq, and RNA-seq profiles), defining 11 chromatin states (E1–E11) including E5 active enhancers. I linked these regulatory elements to complex traits through 10,000 genome-wide circular-shift permutations and cross-species stratified LDSC (6,536 tests, 43 × 152) projecting sheep E5 enhancers to human (hg38 → hg19) on Pan-UKB summary statistics.
+                </p>
+              </div>
+            </details>
+          </div>
+          <a class="pub-right" href="assets/sheep_epimap_fig1.jpg" target="_blank" rel="noopener" title="Click to view full-resolution SheepEpimap Fig. 1">
             <img src="assets/sheep_epimap_fig1.jpg" alt="SheepEpimap Fig. 1 graphical overview">
           </a>
-          <div>
-            <div class="pub-title">A multi-tissue epigenomic atlas links the sheep non-coding genome to domestication and complex traits</div>
-            <div class="pub-authors">Z. Meng* et al., including <strong>X. Sun*</strong> (co-first author)</div>
-            <div class="pub-venue"><span class="venue-tag">bioRxiv Preprint · Under review at Nature Genetics</span> 2026 · SheepEpimap (43 tissues, 516 epigenomic profiles, chromatin-state heritability &amp; enhancer enrichment)</div>
-            <div class="pills">
-              <a class="pill" href="https://doi.org/10.64898/2026.08.22.746371" target="_blank" rel="noopener">bioRxiv: 10.64898/2026.08.22.746371</a>
-              <a class="pill" href="https://github.com/sunxiangrong/BioMultiOmics-Toolkit/tree/main/03_project_workflows/02_SheepEpimap" target="_blank" rel="noopener">Project &amp; Enrichment Methods</a>
+        </article>
+
+        <!-- 03: SheepCA (Collapsed by default, clean stats placeholder) -->
+        <article class="pub-card">
+          <div class="pub-left">
+            <div class="pub-meta">
+              <span class="pub-idx">03</span>
+              <span>2026 &nbsp;·&nbsp; <span class="pub-journal">Manuscript in Preparation</span></span>
             </div>
-            <div class="pub-fig-note">Left: Fig. 1 overview from the CC-BY bioRxiv preprint — 43 tissues (516 CUT&amp;Tag, ATAC-seq, RNA-seq), chromatin states, ChromBPNet GRNs, and cross-species trait enrichment (click image to enlarge).</div>
+            <h3 class="pub-headline">Single-cell regulatory genetics and cross-species complex-trait mapping in sheep (SheepCA)</h3>
+            <details class="pub-more">
+              <summary>
+                <span class="rm-toggle"><span class="rm-chevron">⌄</span><span class="rm-label-more">Read More</span><span class="rm-label-less">Show Less</span></span>
+                <span class="pub-actions">
+                  <a href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">Code</a>
+                  <a href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/08_scrna_lineage_trait_fdr_dotplot.ipynb" target="_blank" rel="noopener">Colab Demo</a>
+                </span>
+              </summary>
+              <div class="pub-body">
+                <div class="pub-authors">X. Zhang*, <strong>X. Sun*</strong>, et al.</div>
+                <p class="pub-abstract">
+                  Building on the team's <strong>SheepCA</strong> single-cell atlas (1.46M cells/nuclei, 42 tissues, 129 cell types), I led three downstream analyses: cell-context ieQTL identification via DWLS deconvolution and OmiGA/Scanpy (980 significant ieQTLs, 879 unique ieGenes across 35 tissue–cell-type pairs / 19 tissues); GWAS × single-cell trait association using scPagwas; and cross-species comparison with human diseases across 15 sheep and human traits.
+                </p>
+              </div>
+            </details>
           </div>
-        </div>
-      </div>
+          <div class="pub-right">
+            <div class="pub-stats-panel" aria-label="SheepCA atlas scale">
+              <div class="pub-stat-cell"><span class="pub-stat-num">1.46M</span><span class="pub-stat-lbl">cells / nuclei</span></div>
+              <div class="pub-stat-cell"><span class="pub-stat-num">42</span><span class="pub-stat-lbl">tissues</span></div>
+              <div class="pub-stat-cell"><span class="pub-stat-num">129</span><span class="pub-stat-lbl">cell types</span></div>
+              <div class="pub-stat-cell"><span class="pub-stat-num">980</span><span class="pub-stat-lbl">significant ieQTLs</span></div>
+            </div>
+          </div>
+        </article>
 
-      <div class="pub-item">
-        <div class="pub-title">Single-cell regulatory genetics and cross-species complex-trait mapping in sheep (SheepCA)</div>
-        <div class="pub-authors">X. Zhang*, <strong>X. Sun*</strong> (second co-first author), et al.</div>
-        <div class="pub-venue"><span class="venue-tag prep">Manuscript in Prep · VIBE 2026</span> 1.46M cells across 42 tissues &amp; 129 cell types · Conference poster presented at VIBE 2026</div>
-
-        <div class="pills">
-          <a class="pill" href="https://github.com/sunxiangrong/SheepCellAtlas" target="_blank" rel="noopener">SheepCellAtlas Code</a>
-          <a class="pill" href="https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/08_scrna_lineage_trait_fdr_dotplot.ipynb" target="_blank" rel="noopener">Colab Demo (scPagwas)</a>
-        </div>
+        <!-- 04: Earlier Peer-Reviewed Outputs (Collapsed, full width) -->
+        <article class="pub-card pub-card-full">
+          <div class="pub-left">
+            <div class="pub-meta">
+              <span class="pub-idx">04</span>
+              <span>2022 – 2024 &nbsp;·&nbsp; <span class="pub-journal">Peer-Reviewed Conferences &amp; Journals</span></span>
+            </div>
+            <h3 class="pub-headline">Pathway-guided interpretable deep learning for neurodegenerative and autoimmune disease gene prioritisation</h3>
+            <details class="pub-more">
+              <summary>
+                <span class="rm-toggle"><span class="rm-chevron">⌄</span><span class="rm-label-more">Read More</span><span class="rm-label-less">Show Less</span></span>
+                <span class="pub-actions">
+                  <a href="https://doi.org/10.1109/PRML59573.2023.10348276" target="_blank" rel="noopener">IEEE PRML 2023</a>
+                  <a href="https://link.springer.com/chapter/10.1007/978-981-97-0903-8_14" target="_blank" rel="noopener">ICAI 2023</a>
+                </span>
+              </summary>
+              <div class="pub-body">
+                <div class="pub-authors"><strong>X. Sun</strong> — IEEE PRML 2023 (1st, oral) · ICAI 2023 (2nd, oral, Springer) · Chinese Medical Association poster (2022, 1st) · <em>Chinese Modern Applied Pharmacy</em> (2024, 2nd)</div>
+                <p class="pub-abstract">
+                  Applied existing pathway-guided models such as P-Net, PASNet, and TOSICA in medical disease studies where interpretability is essential. Recognising that biological pathways alone cannot capture complex regulatory interactions motivated building broader sheep multi-omics regulatory atlases as biological priors during my PhD.
+                </p>
+              </div>
+            </details>
+          </div>
+        </article>
       </div>
-
-      <div class="pub-item">
-        <div class="pub-title">Pathway-guided interpretable deep learning for neurodegenerative disease gene prioritisation</div>
-        <div class="pub-authors"><strong>X. Sun</strong> — IEEE PRML 2023 (1st, oral) · ICAI 2023 (2nd, oral, Springer)</div>
-        <div class="pub-venue"><span class="venue-tag conf">Peer-Reviewed Conferences &amp; Journals · 2022–2023</span> Applied existing biology-informed models (P-Net / PASNet / TOSICA); plus 1st-author journal article in <em>Acta Medicinae Sinica</em> (2023)</div>
-        <div class="pills">
-          <a class="pill" href="https://doi.org/10.1109/PRML59573.2023.10348276" target="_blank" rel="noopener">IEEE DOI</a>
-          <a class="pill" href="https://link.springer.com/chapter/10.1007/978-981-97-0903-8_14" target="_blank" rel="noopener">Springer Chapter</a>
-        </div>
-      </div>
-      <div class="pub-fig-note">* Equal contribution (co-first authors)</div>
+      <div class="pub-fig-note">* Equal contribution (co-first authors). Click any Fig. 1 overview on the right to view full resolution.</div>
     </section>
 
     <section id="software">
